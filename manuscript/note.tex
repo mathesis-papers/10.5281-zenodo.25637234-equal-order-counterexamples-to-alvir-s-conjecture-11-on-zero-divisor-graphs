@@ -1,0 +1,359 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Zero-divisor graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb F}
+\title{Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A pair of rings realizing the same triangle in Anderson, Frazier, Lauve and Livingston (2001,
+Example~2.1(a)(iv)) refutes necessity in Alvir's Conjecture~11
+(arXiv:1508.02432v1, \S4, p.~7) with or without loops.
+We show that sufficiency fails even among finite reduced commutative
+rings with identity of the same order. For each integer $t\ge1$ we
+classify all such rings of order $14\,400^t$ with $4\,032^t$ regular elements.
+At most $t+1$ of them up to isomorphism share a compressed graph,
+with equality exactly for $5t$ field factors. For each fixed compression, one degree multiplicity
+distinguishes the ordinary graphs. More generally, the extreme degrees
+and selected degree multiplicities recover every nonzero finite reduced
+commutative ring with identity other than a field.
+\end{abstract}
+
+\section{The two implications}
+Can one recover a zero-divisor graph from its compressed graph and
+the number of regular elements? Even fixing the ring order leaves
+arbitrarily many possibilities. For finite products of finite fields the compression
+retains the number of factors, and a degree multiplicity can reveal how many
+of them have order two.
+
+Let $R$ be a nonzero commutative ring with identity. Write
+$\operatorname{ann}(x)=\{y\in R:xy=0\}$ and
+$Z(R)=\{x:\operatorname{ann}(x)\ne\{0\}\}$. Elements outside $Z(R)$
+are regular. We use the simple graphs of Alvir \cite[p.~1]{Alvir}.
+In the ordinary graph $\Gamma(R)$ of Anderson and Livingston \cite{AL},
+the vertices are $Z(R)-\{0\}$, with distinct $x,y$ adjacent exactly when $xy=0$.
+The compressed graph $\Gamma_C(R)$ identifies vertices with equal
+annihilators and joins distinct classes with zero product
+\cite[Definition~1.1, p.~2]{SW}. Spiroff and Wickham credit Mulay
+\cite{M} for the underlying ideas. Replacing either factor by one
+with the same annihilator preserves vanishing.
+Alvir also advocates allowing loops in both graphs
+\cite[abstract and p.~6]{Alvir}. Under that convention we put a loop
+at $x$ and at its class precisely when $x^2=0$.
+\begin{quote}
+\textbf{Conjecture 11} \cite[\S4, p.~7]{Alvir}.\\
+``Let $R_1,R_2$ be two commutative rings. Then \mbox{$\Gamma(R_1)\cong\Gamma(R_2)$}
+if and only if\\
+(1) $\Gamma_C(R_1)\cong\Gamma_C(R_2)$, and\\
+(2) $|R_1-Z(R_1)|=|R_2-Z(R_2)|$.''
+\end{quote}
+
+The forward implication asks whether an ordinary graph determines
+both the compression and the regular count. In a ring with a square-zero
+maximal ideal, all the nonzero elements of that ideal are adjacent,
+so the graph can lose the size of the residue field. For the reverse
+implication the difficulty is different. Even in a product of two fields,
+the regular count gives the product of the two class sizes, whereas
+the graph records both sizes separately.
+
+\newpage
+\paragraph{Necessity under both conventions.}
+Write $\F_q$ for the field of prime power order $q$.
+Consider two realizations of a triangle in Anderson, Frazier, Lauve
+and Livingston \cite[Example~2.1(a)(iv), author copy, pp.~2--3]{A},
+\[
+ \F_4[X]/(X^2) \qquad\text{and}\qquad \F_2[X,Y]/(X,Y)^2.
+\]
+In each ring the ideal of elements with zero constant term has order
+four and square zero. Every element outside it is a unit, being a nonzero constant times $1+z$, with
+$(1+z)^{-1}=1-z$ for $z$ in the ideal. Thus its three nonzero elements
+are precisely the vertices, all with that ideal as annihilator. Both
+graphs are triangles, with a loop at every vertex if allowed, and
+both compress to one vertex. The regular counts are $16-4=12$ and
+$8-4=4$, contradicting condition~(2).
+
+\paragraph{Another obstruction (simple graphs).}
+Anderson, Frazier, Lauve and Livingston \cite[Example~2.1(a)(ii)]{A}
+list $\mathbb Z/9\mathbb Z$ and $\F_2\times\F_2$ for the same single edge.
+In the first ring, $3$ and $6$ have the common annihilator $\{0,3,6\}$.
+In the second, the two coordinate vectors have distinct annihilators.
+Thus the compressed graphs have one and two vertices, respectively,
+and the regular counts are six and one. With loops the ordinary graphs
+differ too, since $3$ and $6$ have square zero and the coordinate vectors do not.
+
+\paragraph{Sufficiency.}
+The rings in this paragraph and in Sections~2 and~3 are reduced, so no vertex
+has square zero and either convention gives the same graphs.
+In $\F_q\times\F_r$ the nonzero points of each axis have the opposite
+axis as annihilator. Hence the compressed graph is one edge and the
+ordinary graph is complete bipartite with parts of sizes $q-1,r-1$
+\cite[Example~2.1(c)]{A}. Their product counts regular elements,
+whereas their sum counts vertices.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Ring & Part sizes & Regular elements & Vertices\\
+\midrule
+$\F_3\times\F_7$ & $2,6$ & $12$ & $8$\\
+$\F_2\times\F_{13}$ & $1,12$ & $12$ & $13$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The unequal vertex counts refute sufficiency. Alvir's Theorem~10
+\cite[pp.~6--7]{Alvir} also gives the compressed isomorphism for
+the squarefree moduli $21$ and $26$. For the separate ordinary graphs
+see Alikhani and Mirvakili \cite[pp.~21, 25]{AM}, following Redmond \cite{R}.
+
+\section{How many ordinary graphs share a compression?}
+For prime powers $q_i$ put $P(q_1,\ldots,q_n)=\prod_{i=1}^n\F_{q_i}$.
+Every nonzero finite reduced commutative ring with identity has this
+form by the structure theorem for reduced Artinian rings.
+For $n\ge2$, a vertex has nonempty proper support $S$, the set of its
+nonzero coordinates. Its annihilator consists of the tuples vanishing on $S$.
+Coordinate vectors distinguish these annihilators. Every such $S$ occurs,
+and disjointness of supports is exactly adjacency between classes.
+Thus the compressed graph depends only on $n$ and has $2^n-2$ vertices.
+For three fields this is the support construction of Ma and Zhang
+\cite[pp.~1--2, Corollary~3]{MZ}.
+
+With $N=\prod_i q_i$, the size $w(S)$ of the class and the common
+degree $d(S)$ of its members in the ordinary graph satisfy
+\begin{equation}\label{eq:degree}
+ w(S)=\prod_{i\in S}(q_i-1),\qquad
+ d(S)+1=\prod_{i\notin S}q_i=N\Big/\prod_{i\in S}q_i.
+\end{equation}
+Indeed the choices on $S$ are independent, and every nonzero tuple
+in the annihilator is a neighbor. Full support gives
+$U=\prod_i(q_i-1)$ regular elements, leaving $N-U-1$ vertices.
+Anderson et al.\ \cite[author copy, p.~14, before Theorem~4.1]{A} give the degree
+and vertex counts. In the degree product on that page the printed
+condition $a_{i_j}\ne0$ should read $a_{i_j}=0$, since the zero
+coordinates are free in the annihilator. See also Masalkar et al.\ \cite[Lemma~2.26(1)--(5), p.~11]{MK}
+for the support, class size and degree formulas.
+
+\newpage
+\begin{theorem}\label{thm:count}
+Let $t,n$ be positive integers and $r=5t-n$. Among finite reduced
+commutative rings with identity of order $N=14\,400^t$ with $4\,032^t$
+regular elements, the number of isomorphism classes with $2^n-2$
+compressed zero-divisor vertices is
+\[
+ \max\{0,t+1-2|r|\}.
+\]
+For fixed $n$ their compressed graphs are isomorphic. Each ring is
+a product of fields with orders and multiplicities as follows, for
+one integer $\max\{-r,2r\}\le h\le\min\{t,t+r\}$.
+\[
+\begin{array}{c|cccccccc}
+ \text{order}&2&4&8&64&3&9&5&25\\
+ \text{multiplicity}&h+r&h-2r&h-r&t+r-h&2(t-h)&h&2(t-h)&h
+\end{array}
+\]
+Exactly $h+r$ ordinary vertices have degree $N/2-1$.
+\end{theorem}
+\begin{proof}
+The order has three prime divisors, so the ring is not a field.
+The compressed vertex count therefore forces $n$ field factors. We first
+restrict their orders by divisibility.
+Each order $p^e$ divides $N=(2^6 3^2 5^2)^t$, and $p^e-1$ divides
+$(2^6 3^2 7)^t$. We claim that the possible orders lie in
+\[
+ 2,4,8,64,\qquad 3,9,\qquad 5,25.
+\]
+If $4\mid e$, then $p^4-1$ contributes a forbidden prime
+($5,5,13$ for $p=2,3,5$ respectively).
+For any odd prime $\ell\mid e$, the odd integer
+$1+p+\cdots+p^{\ell-1}$ divides $p^e-1$.
+For $p=3,5$ this sum exceeds one and is prime to $3$ and $7$, since both bases have order
+six modulo $7$ and the sum is $1$ modulo $3$.
+For $p=2$, $2^\ell-1$ is prime to $3$ and divisible by $7$ only for
+$\ell=3$. Finally $9\nmid e$ in this case since $73\mid 2^9-1$.
+
+Thus for $3,5$ only exponents $1,2$ remain, and for $2$ only
+$1,2,3,6$ remain.
+
+Write $a,b,c,d,u,f,g,h$ for the multiplicities in the displayed order.
+Comparing exponents of $2,3,5$ in $N$ and of $2,3,7$ in $U$ gives
+\[
+\begin{aligned}
+a+2b+3c+6d&=6t,& u+2f&=2t,& g+2h&=2t,\\
+u+3f+2g+3h&=6t,& b+2d+h&=2t,& c+d&=t.
+\end{aligned}
+\]
+The equations for $u,g$ in the first row reduce the first equation
+in the second row to $6t+f-h=6t$. Thus $f=h$, $u=g=2(t-h)$,
+$b=2t-2d-h$, $c=t-d$ and $a=d+2h-t$.
+The sum of all eight multiplicities is $6t-d-h=n$, giving $d=t+r-h$.
+Substitution yields the table. Nonnegativity gives exactly the stated
+interval, and conversely each integer in it satisfies all six equations
+and the factor count. For $r\ge0$ the interval is $[2r,t]$ and for
+$r<0$ it is $[-r,t+r]$, giving the asserted count in both cases.
+
+By \eqref{eq:degree}, degree $N/2-1$ occurs precisely on singleton
+supports of order-two factors, once per factor. This separates all
+the ordinary graphs for fixed $n$, hence also the rings.
+\end{proof}
+
+The unique maximum $t+1$ occurs for $n=5t$. In that case the table gives
+\[
+ A^h\times B^{t-h},\qquad
+ A=P(2,4,8,9,25),\qquad B=P(3,3,5,5,64),\qquad 0\le h\le t,
+\]
+omitting zero powers. Already $A$ and $B$ have equal order, equal
+regular count and isomorphic compressions. They have respectively
+one and zero vertices of degree $7\,199$.
+
+\newpage
+\section{What the degrees determine}
+\begin{corollary}
+Let $t\ge1$ be an integer. For a finite reduced commutative ring with
+identity of order $N=14\,400^t$ with $4\,032^t$ regular elements, the
+ordinary zero-divisor degree set is $\{d-1:d\mid N,\ 1<d<N\}$ if and
+only if both $\F_2$ and $\F_3$ occur as direct factors, where $\F_q$
+denotes the field of order $q$. Among these rings with the full degree
+set, exactly $t-1$ isomorphism classes have $2^{5t}-2$ compressed
+vertices, with pairwise nonisomorphic ordinary graphs.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:degree} the degrees plus one are the nonempty proper
+subproducts of field orders. Divisors $2,3$ force the indicated factors.
+Conversely, use the table of Theorem~\ref{thm:count}. For each of $3,5$
+there are $2(t-h)\ge2$ exponents equal to one, and the rest equal two.
+For $2$ the exponents are $a$ ones, $b$ twos, $c$ threes and $d$ sixes,
+where $a=h+r>0$, $b=h-2r$, $c=h-r$ and $d=t+r-h$.
+
+In increasing order, an exponent $s$ extends a full interval of subset
+sums $[0,m]$ to $[0,m+s]$ if $s\le m+1$, by adjoining $[s,m+s]$.
+Thus the ones and twos give full intervals for every prime.
+For base two, $a+2b=3c$ and $a>0$ imply $c\ge1$, so the threes can
+be added, and then $a+2b+3c=6c\ge6$ allows all sixes.
+The three primes can be treated independently. For $n=5t$ the conditions
+are $0<h<t$, and the degree multiplicity separates the graphs.
+\end{proof}
+
+Anderson et al.\ \cite[Theorem~4.1, author copy, pp.~14--15]{A} recover a finite
+reduced nonfield from its graph. We retain their extreme degrees and
+replace the adjacency argument by a count for each prime separately.
+
+\begin{proposition}
+Let $R$ be a nonzero finite reduced commutative ring with identity
+that is not a field. Write $\delta,\Delta$ for the minimum and maximum
+degrees of its ordinary zero-divisor graph and $N=(\delta+1)(\Delta+1)$.
+Then $N=|R|$, and $\delta,\Delta$ together with the multiplicities
+of degrees $N/p^j-1$ for primes $p$ and integers $j\ge1$ with
+$p^{2j}\mid N$ determine $R$ up to isomorphism. In particular, two
+such rings are isomorphic exactly when their degree multisets agree.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:degree}, $\delta+1$ is the smallest field order and
+$\Delta+1$ the product of the remaining orders. Fix $p\mid N$, and
+let $m$ be its exponent in $N$. Recover the numbers of factors of
+orders $p^j$ in increasing order for $1\le j\le\lfloor m/2\rfloor$.
+The multiplicity at $N/p^j-1$ counts supports of product $p^j$,
+weighted by $w(S)$ in \eqref{eq:degree}. Every such support is proper
+since $p^j<N$. Subtract the weights of all such supports made up of
+smaller factors, already known. The remainder counts only singletons
+of order $p^j$, each with weight $p^j-1$. Division by this weight
+gives the required number.
+
+At most one exponent for $p$ can exceed $m/2$. Its value, if present,
+is the positive difference between $m$ and the sum of the recovered
+exponents. Repeating for all primes recovers the product of fields.
+Conversely a ring isomorphism preserves all degrees.
+\end{proof}
+
+\begin{example}
+Fix an odd prime $p$ and an integer $m\ge2$. At order $N=2p^m$
+none of the multiplicities specified in Proposition~3 can be dropped
+if one retains just the extreme degrees and the other specified
+multiplicities. Indeed, for each $1\le j\le\lfloor m/2\rfloor$ compare
+the following products of fields, with subscripts indicating orders,
+\[
+ \F_2\times\F_{p^m}\qquad\text{and}\qquad
+ \F_2\times\F_{p^j}\times\F_{p^{m-j}}.
+\]
+Both have minimum degree $1$ and maximum degree $p^m-1$.
+The specified degrees are $N/p^i-1$ for $1\le i\le\lfloor m/2\rfloor$.
+No support in the first ring has product $p^i$ in this range.
+In the second ring only $i=j$ occurs, on one singleton, or two
+when $2j=m$. Thus that multiplicity alone distinguishes the rings
+among the specified data.
+\end{example}
+
+\newpage
+\section*{Formalization and finite checks}
+In \href{https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/AlvirConjectureEleven.lean}{\texttt{AlvirConjectureEleven.lean}},
+\texttt{smallResult} uses the two products in the table of Section~1 to refute the
+equivalence, and \texttt{result} transports the refutation to arbitrary
+carrier universes (Codex CLI, 17 December 2026). The Lean4Human
+\href{https://github.com/lean4human/L4H-20261217-204334-488C-AlvirZeroDivisorGraphIsomorphismConjecture/blob/464e865e026cf450d325fd68d7ace78550ef49d6/lean/proofs/proposition/Solution.lean}{\texttt{Solution.lean}}
+(Codex agent, same date) adapts this argument in \texttt{wishpool\_disproof}.
+Both use simple graphs.
+
+For the support argument see Ma and Zhang \cite[\S5, p.~7]{MZ} and
+\href{https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/RatherProblemOne.lean}{\texttt{RatherProblemOne.lean}} (support lemmas by Codex CLI, 12 November 2026).
+In the \texttt{Support} namespace, \texttt{graph} defines the ordinary graph.
+The declarations \texttt{vertex\_iff} and \texttt{mul\_eq\_zero\_iff}
+characterize vertices and zero products by their supports.
+The lemma \texttt{support\_fiber\_card} gives the size of a support class.
+
+The counterexamples to necessity, the loop comparisons and the classification
+and reconstruction results have written proofs. The accompanying Python
+code checks the six small rings and enumerates all field multisets
+for $1\le t\le5$. It also checks Example~4 for $p=3,5,7$
+and $2\le m\le12$.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{Alvir} R. Alvir, \emph{Zero-Divisor Graphs of Quotient Rings},
+\href{https://arxiv.org/abs/1508.02432v1}{arXiv:1508.02432v1} (2015).
+\bibitem{AL} D. F. Anderson and P. S. Livingston,
+\emph{The Zero-Divisor Graph of a Commutative Ring},
+\href{https://doi.org/10.1006/jabr.1998.7840}{J. Algebra \textbf{217} (1999), 434--447}.
+\bibitem{M} S. B. Mulay, \emph{Cycles and Symmetries of Zero-Divisors},
+\href{https://doi.org/10.1081/AGB-120004502}{Comm. Algebra \textbf{30} (2002), 3533--3558}.
+\bibitem{SW} S. Spiroff and C. Wickham,
+\emph{A Zero Divisor Graph Determined by Equivalence Classes of Zero Divisors},
+\href{https://arxiv.org/abs/0801.0086v2}{arXiv:0801.0086v2} (2009),
+\href{https://doi.org/10.1080/00927872.2010.488675}{Comm. Algebra \textbf{39} (2011), 2338--2348}.
+\bibitem{A} D. F. Anderson, A. Frazier, A. Lauve and P. S. Livingston,
+\href{https://webpages.math.luc.edu/~lauve/papers/zerodivisorgraphs.pdf}{\emph{The Zero-Divisor Graph of a Commutative Ring, II}},
+in \emph{Ideal Theoretic Methods in Commutative Algebra}, Lecture Notes in Pure and Applied Mathematics
+\textbf{220}, Marcel Dekker, New York, 2001, pp.~61--72. \href{https://doi.org/10.1201/9780429187902-5}{DOI}.
+\bibitem{AM} S. Alikhani and S. Mirvakili,
+\emph{Independent sets of some graphs associated to commutative rings},
+\href{https://arxiv.org/abs/1301.1452v1}{arXiv:1301.1452v1} (2013).
+\bibitem{R} S. P. Redmond, \emph{On zero-divisor graphs of small finite commutative rings},
+\href{https://doi.org/10.1016/j.disc.2006.07.025}{Discrete Math. \textbf{307} (2007), 1155--1166}.
+\bibitem{MZ} H. Ma and W. Zhang,
+\emph{Strict log-concavity for Rather's three-prime zero-divisor problem and three-field products},
+\href{https://doi.org/10.5281/zenodo.24647405}{Zenodo, 29 November 2026}.
+\bibitem{MK} K. D. Masalkar, A. Khairnar, A. Lande and A. Patil,
+\emph{Spectra of the zero-divisor graph of finite rings},
+\href{https://arxiv.org/abs/2106.15977v2}{arXiv:2106.15977v2} (2022).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
