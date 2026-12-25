@@ -5,13 +5,15 @@
 A pair of rings realizing the same triangle in Anderson, Frazier, Lauve and Livingston (2001, Example 2.1(a)(iv)) refutes necessity in Alvir's Conjecture 11 (arXiv:1508.02432v1, §4, p. 7) with or without loops. We show that sufficiency fails even among finite reduced commutative rings with identity of the same order. For each integer t ≥ 1 we classify all such rings of order 14400^t with 4032^t regular elements. At most t+1 of them up to isomorphism share a compressed graph, with equality exactly for 5t field factors. For each fixed compression, one degree multiplicity distinguishes the ordinary graphs. More generally, the extreme degrees and selected degree multiplicities recover every nonzero finite reduced commutative ring with identity other than a field.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25637235](https://doi.org/10.5281/zenodo.25637235)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25637234](https://doi.org/10.5281/zenodo.25637234)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [alvir-2015-conjecture-11](https://mathesis-omega-research.apps.chrono-ai.fun/papers/alvir-2015-conjecture-11?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/alvir-2015-conjecture-11?version=1
+Haobo Ma, Wenlin Zhang (2026). Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1. Mathesis, version 1. https://doi.org/10.5281/zenodo.25637235
 
 ## Statement progress
 
